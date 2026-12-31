@@ -1,0 +1,221 @@
+LITTLE ELSEWHERE — SOURCE CODE LICENSE
+Copyright (c) 2026 Little Elsewhere (sOph). All rights reserved.
+
+Colophon — software by Little Elsewhere.
+
+1. SCOPE
+
+This License governs the use, reproduction, modification and
+distribution of the original source code of the Colophon project
+(the "Original Software").
+
+The Original Software is the entire contents of this repository,
+excluding the third-party components listed in Section 3, which
+remain governed exclusively by their respective licenses.
+
+2. ALL RIGHTS RESERVED
+
+Except as permitted by applicable law and as provided in Section 3,
+without prior written authorization from Little Elsewhere you may
+not:
+
+  a) copy, reproduce or redistribute the Original Software, in
+     whole or in part;
+  b) modify, adapt or create derivative works of it;
+  c) use it for commercial purposes or integrate it into other
+     products, services or repositories;
+  d) present it, in whole or in part, as your own work.
+
+Viewing and forking this repository on GitHub remain possible
+under the GitHub Terms of Service; forking confers no right to
+use, modify or redistribute the Original Software outside the
+platform.
+
+The official Colophon application and website are free for anyone
+to use in accordance with the product's Terms of Service. This
+License concerns the source code only and does not restrict the
+use of the published product in any way.
+
+3. THIRD-PARTY COMPONENTS (EXCLUSIONS)
+
+This License does not apply to the following components,
+distributed with the project under their respective licenses, with
+the rights of their respective copyright holders. Anyone receiving
+them retains all rights granted by those licenses, including the
+right to reproduce, modify and redistribute them as those licenses
+provide. No component in this section is covered by the
+prohibitions of Section 2.
+
+  - dict/it.aff, dict/it.dic — dictionary-it (Italian Writing
+    Aids), Copyright Andrea Pescetti and other authors — GPL-3.0
+    (text: dict/LICENSE-dizionario-GPL3.txt)
+  - dict/en.aff, dict/en.dic — dictionary-en (SCOWL) — MIT and
+    BSD (text: dict/LICENSE-dizionario-EN.txt)
+  - hunspell.bundle.js — hunspell-asm (Hunspell compiled to
+    WebAssembly) — MIT
+  - lib/mobi.js — derived from foliate-js, modified for Colophon —
+    MIT (text: lib/LICENSE-foliate-js.txt)
+  - lib/jszip.min.js — JSZip — MIT (text: lib/LICENSE-jszip.txt)
+  - lib/mammoth.browser.min.js — mammoth.js — BSD-2-Clause
+    (text: lib/LICENSE-mammoth.txt)
+  - lib/marked.umd.js — marked — MIT (text: lib/LICENSE-marked.txt)
+  - lib/pdf/ — pdf.js — Apache-2.0 (text: lib/LICENSE-pdfjs.txt)
+  - fonts/roboto-flex.woff2 — Roboto Flex — SIL Open Font License
+    1.1 (text: fonts/LICENSE-Roboto-Flex-OFL.txt)
+
+4. DISTRIBUTION
+
+Anyone distributing the Original Software, or an application
+containing it, must:
+
+  - keep the copyright notices and license files indicated in
+    Section 3 intact;
+  - accompany the files released under GPL-3.0 with their full
+    license text and keep them usable as distinct works, without
+    extending the prohibitions of this License to them;
+  - not remove or obscure the attributions contained in the files
+    listed in Section 3.
+
+5. PREVIOUS VERSIONS
+
+Commits and releases published before the adoption of this
+License, when this repository was distributed under the MIT
+License, remain distributed under the MIT License. This License
+applies to subsequent commits and releases.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+CLAIMS, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+7. CONTACT
+
+For requests for permission to use, reproduce or integrate the
+software, or for commercial licenses:
+ciao@littlelsewhere.com
+
+8. LANGUAGE
+
+This License is provided in English and Italian. In case of any
+conflict or inconsistency between the two versions, the English
+version prevails.
+
+=====================================================================
+
+VERSIONE ITALIANA (riferimento; in caso di conflitto prevale il
+testo inglese)
+
+LITTLE ELSEWHERE — LICENZA DI CODICE SORGENTE
+Copyright (c) 2026 Little Elsewhere (sOph). Tutti i diritti
+riservati.
+
+Colophon — software di Little Elsewhere.
+
+1. OGGETTO
+
+La presente licenza ("Licenza") regola l'uso, la riproduzione, la
+modifica e la distribuzione del codice sorgente originale del
+progetto Colophon ("Software Originale").
+
+Il Software Originale è l'intero contenuto di questa repository,
+esclusi i componenti di terze parti elencati nella Sezione 3, che
+restano governati esclusivamente dalle rispettive licenze.
+
+2. TUTTI I DIRITTI RISERVATI
+
+Salvo quanto consentito dalla legge applicabile e quanto previsto
+dalla Sezione 3, senza previa autorizzazione scritta di Little
+Elsewhere non è consentito:
+
+  a) copiare, riprodurre o ridistribuire il Software Originale,
+     in tutto o in parte;
+  b) modificarlo, adattarlo o creare opere derivate;
+  c) usarlo per scopi commerciali o integrarlo in altri prodotti,
+     servizi o repository;
+  d) presentarlo, in tutto o in parte, come opera propria.
+
+La visualizzazione e il fork della repository su GitHub restano
+possibili ai sensi dei Termini di Servizio di GitHub; il fork non
+conferisce alcun diritto di uso, modifica o redistribuzione del
+Software Originale al di fuori della piattaforma.
+
+L'applicazione e il sito web ufficiali di Colophon sono gratuiti
+e liberamente utilizzabili da chiunque secondo i Termini di
+servizio del prodotto. La presente Licenza riguarda esclusivamente
+il codice sorgente e non limita in alcun modo l'uso del prodotto
+pubblicato.
+
+3. COMPONENTI DI TERZE PARTI (ESCLUSIONI)
+
+La presente Licenza non si applica ai seguenti componenti,
+distribuiti insieme al progetto sotto le rispettive licenze, con i
+diritti dei rispettivi titolari del copyright. Chi li riceve
+conserva tutti i diritti garantiti da tali licenze, inclusa la
+facoltà di riprodurli, modificarli e ridistribuirli nei termini
+in esse previsti. Nessun componente di questa sezione è coperto
+dai divieti della Sezione 2.
+
+  - dict/it.aff, dict/it.dic — dictionary-it (Italian Writing
+    Aids), Copyright Andrea Pescetti e altri autori — GPL-3.0
+    (testo: dict/LICENSE-dizionario-GPL3.txt)
+  - dict/en.aff, dict/en.dic — dictionary-en (SCOWL) — MIT e BSD
+    (testo: dict/LICENSE-dizionario-EN.txt)
+  - hunspell.bundle.js — hunspell-asm (Hunspell compilato in
+    WebAssembly) — MIT
+  - lib/mobi.js — derivato da foliate-js, modificato per Colophon —
+    MIT (testo: lib/LICENSE-foliate-js.txt)
+  - lib/jszip.min.js — JSZip — MIT (testo: lib/LICENSE-jszip.txt)
+  - lib/mammoth.browser.min.js — mammoth.js — BSD-2-Clause
+    (testo: lib/LICENSE-mammoth.txt)
+  - lib/marked.umd.js — marked — MIT (testo: lib/LICENSE-marked.txt)
+  - lib/pdf/ — pdf.js — Apache-2.0 (testo: lib/LICENSE-pdfjs.txt)
+  - fonts/roboto-flex.woff2 — Roboto Flex — SIL Open Font License
+    1.1 (testo: fonts/LICENSE-Roboto-Flex-OFL.txt)
+
+4. DISTRIBUZIONE
+
+Chi distribuisce il Software Originale, o un'applicazione che lo
+contiene, deve:
+
+  - mantenere intatte le diciture di copyright e i file di licenza
+    indicati nella Sezione 3;
+  - accompagnare i file rilasciati sotto GPL-3.0 con il relativo
+    testo integrale di licenza e mantenerli fruibili come opere
+    distinte, senza estendere su di essi i divieti della presente
+    Licenza;
+  - non rimuovere o offuscare le attribuzioni presenti nei file
+    elencati nella Sezione 3.
+
+5. VERSIONI PRECEDENTI
+
+I commit e le release pubblicati prima dell'adozione della
+presente Licenza, quando questa repository era distribuita sotto
+licenza MIT, restano distribuiti sotto licenza MIT. La presente
+Licenza si applica ai commit e alle release successive.
+
+6. NESSUNA GARANZIA
+
+IL SOFTWARE È FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO,
+ESPLICITE O IMPLICITE, INCLUSE, A TITOLO ESEMPLIFICATIVO, LE
+GARANZIE DI COMMERCIABILITÀ, IDONEITÀ A UN PARTICOLARE SCOPO E
+NON VIOLAZIONE. IN NESSUN CASO L'AUTORE SARÀ RESPONSABILE PER
+RECLAMI, DANNI O ALTRE RESPONSABILITÀ, DERIVANTI DA, O CONNESSI
+ALL'USO DEL SOFTWARE.
+
+7. CONTATTI
+
+Per richieste di autorizzazione all'uso, alla riproduzione,
+all'integrazione o a licenze commerciali:
+ciao@littlelsewhere.com
+
+8. LINGUA
+
+La presente Licenza è fornita in lingua inglese e italiana. In
+caso di conflitto o incongruenza tra le due versioni, prevale la
+versione in lingua inglese.
