@@ -16,10 +16,17 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: All Rights Reserved" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-blue"></a>
+  <img alt="PWA installable" src="https://img.shields.io/badge/PWA-installable-4f46e5">
+  <img alt="Android: Capacitor APK" src="https://img.shields.io/badge/Android-Capacitor%20APK-3ddc84">
+  <a href="https://play.google.com/store/apps/details?id=studio.littleelsewhere.colophon"><img alt="Play Store: coming soon" src="https://img.shields.io/badge/Play%20Store-coming%20soon-lightgrey"></a>
+  <img alt="backend: none · serverless" src="https://img.shields.io/badge/backend-none%20·%20serverless-success">
+  <img alt="Hosted on Cloudflare Pages" src="https://img.shields.io/badge/hosted%20on-Cloudflare%20Pages-f38020">
   <a href="../../releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/elsewhere-s0ph/Colophon-dist?display_name=tag"></a>
+  <a href="LICENSE"><img alt="License: All Rights Reserved" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-blue"></a>
   <img alt="Works offline" src="https://img.shields.io/badge/works-offline-brightgreen">
   <img alt="No account, no ads" src="https://img.shields.io/badge/no%20account-no%20ads-lightgrey">
+  <img alt="Privacy: on device" src="https://img.shields.io/badge/privacy-on%20device-8b5cf6">
+  <img alt="Lang: IT · EN" src="https://img.shields.io/badge/lang-IT%20·%20EN-0ea5e9">
 </p>
 
 <p align="center">
