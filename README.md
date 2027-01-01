@@ -27,6 +27,8 @@
   <img alt="No account, no ads" src="https://img.shields.io/badge/no%20account-no%20ads-lightgrey">
   <img alt="Privacy: on device" src="https://img.shields.io/badge/privacy-on%20device-8b5cf6">
   <img alt="Lang: IT · EN" src="https://img.shields.io/badge/lang-IT%20·%20EN-0ea5e9">
+  <img alt="Uptime status" src="https://img.shields.io/uptimerobot/status/m805236792-e0791bc5ae2880fba8282451">
+  <img alt="Uptime ratio" src="https://img.shields.io/uptimerobot/ratio/m805236792-e0791bc5ae2880fba8282451">
 </p>
 
 <p align="center">
