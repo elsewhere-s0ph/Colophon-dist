@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: All Rights Reserved" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-blue"></a>
-  <a href="https://github.com/elsewhere-s0ph/Colophon-dist/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/elsewhere-s0ph/Colophon-dist?display_name=tag"></a>
+  <a href="../../releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/elsewhere-s0ph/Colophon-dist?display_name=tag"></a>
   <img alt="Works offline" src="https://img.shields.io/badge/works-offline-brightgreen">
   <img alt="No account, no ads" src="https://img.shields.io/badge/no%20account-no%20ads-lightgrey">
 </p>
@@ -69,7 +69,7 @@
 
 1. **Use it right away:** open [colophon-editor.pages.dev](https://colophon-editor.pages.dev), choose a language and pick an EPUB.
 2. **Install it (optional):** in Chrome or Edge use the install button in the address bar; on Android choose "Add to Home screen". It then opens like any other app and works offline.
-3. **On Android:** install the APK from the [Releases](https://github.com/elsewhere-s0ph/Colophon-dist/releases) page. Saving uses the system dialog: your books go to Download/Colophon, or to any folder you choose.
+3. **On Android:** install the APK from the [Releases](../../releases) page. Saving uses the system dialog: your books go to Download/Colophon, or to any folder you choose.
 
 ### How it works
 
@@ -183,7 +183,7 @@ Colophon works on your device and your books are never uploaded. The only networ
 
 ### Feedback and support
 
-Found a bug or have an idea? [Open an issue](https://github.com/elsewhere-s0ph/Colophon-dist/issues). Colophon is free to use; if it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/littlelsewhere). A project by [Little Elsewhere](https://littlelsewhere.com/).
+Found a bug or have an idea? [Open an issue](../../issues). Colophon is free to use; if it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/littlelsewhere). A project by [Little Elsewhere](https://littlelsewhere.com/).
 
 ### License
 
@@ -208,7 +208,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/elsewhere-s0ph/C
 
 1. **Usala subito:** apri [colophon-editor.pages.dev](https://colophon-editor.pages.dev), scegli la lingua e seleziona un EPUB.
 2. **Installala (facoltativo):** in Chrome o Edge usa il pulsante di installazione nella barra dell'indirizzo; su Android scegli «Aggiungi a schermata Home». Si apre poi come qualsiasi altra app e funziona offline.
-3. **Su Android:** installa l'APK dalla pagina delle [release](https://github.com/elsewhere-s0ph/Colophon-dist/releases). Il salvataggio usa la finestra di sistema: i libri finiscono in Download/Colophon, o nella cartella che scegli tu.
+3. **Su Android:** installa l'APK dalla pagina delle [release](../../releases). Il salvataggio usa la finestra di sistema: i libri finiscono in Download/Colophon, o nella cartella che scegli tu.
 
 ### Come funziona
 
@@ -322,7 +322,7 @@ Colophon lavora sul tuo dispositivo e i tuoi libri non vengono mai caricati. Le 
 
 ### Segnalazioni e sostegno
 
-Hai trovato un errore o hai un'idea? [Apri una segnalazione](https://github.com/elsewhere-s0ph/Colophon-dist/issues). Colophon è gratuita; se ti fa risparmiare tempo, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/littlelsewhere). Un progetto di [Little Elsewhere](https://littlelsewhere.com/).
+Hai trovato un errore o hai un'idea? [Apri una segnalazione](../../issues). Colophon è gratuita; se ti fa risparmiare tempo, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/littlelsewhere). Un progetto di [Little Elsewhere](https://littlelsewhere.com/).
 
 ### Licenza
 
