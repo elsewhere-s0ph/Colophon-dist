@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: All Rights Reserved" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-blue"></a>
-  <a href="https://github.com/elsewhere-s0ph/Colophon-dist/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/elsewhere-s0ph/Colophon?display_name=tag"></a>
+  <a href="https://github.com/elsewhere-s0ph/Colophon-dist/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/elsewhere-s0ph/Colophon-dist?display_name=tag"></a>
   <img alt="Works offline" src="https://img.shields.io/badge/works-offline-brightgreen">
   <img alt="No account, no ads" src="https://img.shields.io/badge/no%20account-no%20ads-lightgrey">
 </p>
@@ -63,7 +63,7 @@
 - **Private conversion.** Turn a Word, PDF, Kindle or text file into an EPUB, or an EPUB into another format, without sending anything to an online converter.
 - **Works offline.** Spell checker, dictionaries, fonts and icons are all built in.
 - **Safe to experiment.** Compare before and after chapter by chapter, undo everything with one tap, and get a warning before saving if a change could stop the book from opening on some readers.
-- **Free and source-available.** No ads, no account, no locked features. All rights reserved.
+- **Free.** No ads, no account, no locked features. All rights reserved.
 
 ### Get started
 
@@ -183,7 +183,7 @@ Colophon works on your device and your books are never uploaded. The only networ
 
 ### Feedback and support
 
-Found a bug or have an idea? [Open an issue](https://github.com/elsewhere-s0ph/Colophon/issues). Colophon is free to use; if it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/littlelsewhere). A project by [Little Elsewhere](https://littlelsewhere.com/).
+Found a bug or have an idea? [Open an issue](https://github.com/elsewhere-s0ph/Colophon-dist/issues). Colophon is free to use; if it saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/littlelsewhere). A project by [Little Elsewhere](https://littlelsewhere.com/).
 
 ### License
 
@@ -202,7 +202,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/elsewhere-s0ph/C
 - **Conversione privata.** Trasformi un file Word, PDF, Kindle o di testo in EPUB, o un EPUB in un altro formato, senza mandare nulla a un convertitore online.
 - **Funziona offline.** Correttore ortografico, dizionari, caratteri e icone sono tutti inclusi.
 - **Puoi provare senza paura.** Confronta prima e dopo capitolo per capitolo, annulla tutto con un tocco e ricevi un avviso prima di salvare se una modifica potrebbe impedire l'apertura del libro su alcuni lettori.
-- **Gratuita, col codice consultabile.** Niente pubblicità, niente account, nessuna funzione bloccata. Tutti i diritti riservati.
+- **Gratuita.** Niente pubblicità, niente account, nessuna funzione bloccata. Tutti i diritti riservati.
 
 ### Come iniziare
 
@@ -322,7 +322,7 @@ Colophon lavora sul tuo dispositivo e i tuoi libri non vengono mai caricati. Le 
 
 ### Segnalazioni e sostegno
 
-Hai trovato un errore o hai un'idea? [Apri una segnalazione](https://github.com/elsewhere-s0ph/Colophon/issues). Colophon è gratuita; se ti fa risparmiare tempo, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/littlelsewhere). Un progetto di [Little Elsewhere](https://littlelsewhere.com/).
+Hai trovato un errore o hai un'idea? [Apri una segnalazione](https://github.com/elsewhere-s0ph/Colophon-dist/issues). Colophon è gratuita; se ti fa risparmiare tempo, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/littlelsewhere). Un progetto di [Little Elsewhere](https://littlelsewhere.com/).
 
 ### Licenza
 
